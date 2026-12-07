@@ -1,0 +1,16 @@
+# 개인 앱(별도 관리, .env 포함)과 IDE 폴더는 이 저장소에서 제외
+study_hub/
+study_hub.zip
+.vs/
+
+# 비밀 정보
+.env
+*.env
+**/android/local.properties
+**/android/key.properties
+*.jks
+*.keystore
+
+# Flutter 빌드 결과
+**/build/
+**/.dart_tool/
